@@ -20,91 +20,91 @@ Real algebraic geometry, moment problems, matrix polynomials, positive maps, ope
 
 ## Commutative Moment Problems
 
-* with <a href="https://mathscinet.ams.org/mathscinet/author?authorId=1048067">S. Yoo</a>: <a href="https://zalara.github.io/Papers/The_Core_variety_of_Lower_Degree_Moment_Sequences.pdf">Core Varieties of Moment Matrices with Low-Degree Column Relations</a>.
-* with <a href="https://rnailwal.github.io/">R. Nailwal</a>, <a href="http://www.imfm.si/sodelavci/imfmmember.2025-05-05.3883886399/view?set_language=sl">I. Zobovič</a>: <a href="https://zalara.github.io/Papers/Extension_property.pdf">Truncated moment problems and the extension property on monomial curves.</a>
-* with <a href="https://tu-dresden.de/mn/math/geometrie/kummer">M. Kummer</a>: <a href="https://zalara.github.io/Papers/MomentsOnCubics.pdf">Positive polynomials and the truncated moment problem on plane cubics.</a>
-* with <a href="https://rnailwal.github.io/">R. Nailwal</a>: <a href="https://zalara.github.io/Papers/GQR.pdf">Moment theory approach to Gaussian quadratures with prescribed nodes </a>
-* with <a href="https://www.researchgate.net/profile/Abhishek-Bhardwaj-25">A. Bhardwaj</a>: <a href="https://zalara.github.io/Papers/TMP_elliptic.pdf">A constructive approach to the truncated moment problem on cubic curves in Weierstrass form,</a> in revision in Results in Mathematics.
-* with <a href="https://cs.newpaltz.edu/~fialkowl/">L. Fialkow</a>: <a href="https://link.springer.com/epdf/10.1007/s43036-026-00548-z?sharing_token=9ApdAyKVLJct6NQrwn1Le_e4RwlQNchNByi7wbcMAY74frZ_sXkXtWoEmVW9in5LgLd9z8ToNZeDGQR_oU-Skf_35U4r5h403zuwgx45laJKbxcZgwlpD3dqr8_gWfJi2xFRrt8REVWiMnri-OhOx86G0OXBWyJhmpnoP7FQyq4%3D">The pure Y=X^{d} truncated moment problem: part 1</a>, Advances in Operator Theory 12,5 (2027). (<a href="https://zalara.github.io/Papers/yxd_pure_TMP_part_1.pdf">pdf</a>)
-* with <a href="https://mathscinet.ams.org/mathscinet/author?authorId=1048067">S. Yoo</a>: <a href="https://www.tandfonline.com/doi/full/10.1080/03081087.2026.2755439">Bivariate Truncated Moment Sequences with the Column Relation XY=X^m + q(X), with q of degree m-1</a>, Linear and Multilinear Algebra (2026), 1-27. (<a href="https://zalara.github.io/Papers/TMP_with_XY.pdf">pdf</a>)
+* with <a href="https://mathscinet.ams.org/mathscinet/author?authorId=1048067">S. Yoo</a>: <a href="https://zalara.github.io/Papers/core-varieties-of-moment-matrices-with-low-degree-column-relations.pdf">Core Varieties of Moment Matrices with Low-Degree Column Relations</a>.
+* with <a href="https://rnailwal.github.io/">R. Nailwal</a>, <a href="http://www.imfm.si/sodelavci/imfmmember.2025-05-05.3883886399/view?set_language=sl">I. Zobovič</a>: <a href="https://zalara.github.io/Papers/truncated-moment-problems-and-the-extension-property-on-monomial-curves.pdf">Truncated moment problems and the extension property on monomial curves.</a>
+* with <a href="https://tu-dresden.de/mn/math/geometrie/kummer">M. Kummer</a>: <a href="https://zalara.github.io/Papers/positive-polynomials-and-the-truncated-moment-problem-on-plane-cubics.pdf">Positive polynomials and the truncated moment problem on plane cubics.</a>
+* with <a href="https://rnailwal.github.io/">R. Nailwal</a>: <a href="https://zalara.github.io/Papers/moment-theory-approach-to-gaussian-quadratures-with-prescribed-nodes.pdf">Moment theory approach to Gaussian quadratures with prescribed nodes </a>
+* with <a href="https://www.researchgate.net/profile/Abhishek-Bhardwaj-25">A. Bhardwaj</a>: <a href="https://zalara.github.io/Papers/truncated-moment-problem-on-cubic-curves-in-weierstrass-form.pdf">A constructive approach to the truncated moment problem on cubic curves in Weierstrass form,</a> in revision in Results in Mathematics.
+* with <a href="https://cs.newpaltz.edu/~fialkowl/">L. Fialkow</a>: <a href="https://link.springer.com/epdf/10.1007/s43036-026-00548-z?sharing_token=9ApdAyKVLJct6NQrwn1Le_e4RwlQNchNByi7wbcMAY74frZ_sXkXtWoEmVW9in5LgLd9z8ToNZeDGQR_oU-Skf_35U4r5h403zuwgx45laJKbxcZgwlpD3dqr8_gWfJi2xFRrt8REVWiMnri-OhOx86G0OXBWyJhmpnoP7FQyq4%3D">The pure Y=X^{d} truncated moment problem: part 1</a>, Advances in Operator Theory 12,5 (2027). (<a href="https://zalara.github.io/Papers/pure-y-equals-x-to-d-truncated-moment-problem-part-1-core-variety-approach.pdf">pdf</a>)
+* with <a href="https://mathscinet.ams.org/mathscinet/author?authorId=1048067">S. Yoo</a>: <a href="https://www.tandfonline.com/doi/full/10.1080/03081087.2026.2755439">Bivariate Truncated Moment Sequences with the Column Relation XY=X^m + q(X), with q of degree m-1</a>, Linear and Multilinear Algebra (2026), 1-27. (<a href="https://zalara.github.io/Papers/bivariate-truncated-moment-sequences-with-column-relation-xy-equals-x-to-m-plus-q-of-x.pdf">pdf</a>)
 * with  <a href="https://mathscinet.ams.org/mathscinet/author?authorId=1048067">S. Yoo</a>:
 	<a href="https://link.springer.com/article/10.1007/s43037-026-00508-y">
 	Constructive approach to the truncated moment problem on reducible cubic curves: hyperbolic-type relations,
 	</a> Banach J. Math. Anal. 20, 44 (2026)
-    (<a href="https://zalara.github.io/Papers/TMP_cubic_reducible_2.pdf">pdf</a>).
+    (<a href="https://zalara.github.io/Papers/truncated-moment-problem-on-reducible-cubic-curves-hyperbolic-relations.pdf">pdf</a>).
 * with <a href="https://rnailwal.github.io/">R. Nailwal</a>: <a href="https://www.sciencedirect.com/science/article/pii/S0024379524004816">The truncated univariate rational moment problem</a>, Linear Algebra Appl. 708 (2025) 280-301.
- 	(<a href="https://zalara.github.io/Papers/RTMP-revision.pdf">pdf</a>)
+ 	(<a href="https://zalara.github.io/Papers/truncated-univariate-rational-moment-problem.pdf">pdf</a>)
 * with <a href="https://mathscinet.ams.org/mathscinet/author?authorId=1048067">S. Yoo</a>:
  	<a href="https://link.springer.com/article/10.1007/s11785-024-01554-w?utm_source=rct_congratemailt&utm_medium=email&utm_campaign=oa_20240608&utm_content=10.1007/s11785-024-01554-w">
-	The truncated moment problem on reducible cubic curves I: Parabolic and Circular type relations</a>, Complex Anal. Oper. Theory. 18, 111 (2024) 54 pp. (<a href="https://zalara.github.io/Papers/TMP5.pdf">pdf</a>)
-* <a href="https://www.tandfonline.com/doi/full/10.1080/03081087.2023.2212316">The truncated moment problem on curves y=q(x) and yx^ℓ=1</a>, Linear and Multilinear Algebra 72, 12 (2024) 1922-1966. (<a href="https://zalara.github.io/Papers/TMP4.pdf">pdf</a>)
-* <a href="https://www.sciencedirect.com/science/article/pii/S0022247X22005777?via%3Dihub">The strong truncated Hamburger moment problem with and without gaps</a>, J. Math. Anal. Appl. 516 (2022) 21 pp. (<a href="https://zalara.github.io/Papers/TMP3.pdf">pdf</a>)
-* <a href="https://www.sciencedirect.com/science/article/abs/pii/S0024379522001951">The truncated moment problem on the union of parallel lines</a>, Linear Algebra Appl. 649 (2022) 186-239. (<a href="https://zalara.github.io/Papers/TMP2.pdf">pdf</a>)
-* <a href="https://link.springer.com/article/10.1007/s00020-021-02628-6">The truncated Hamburger moment problems with gaps in the index set</a>, Integ. Equ. Oper. Theory 93 (2021) 36 pp. (<a href="https://zalara.github.io/Papers/TMP1.pdf">pdf</a>)
+	The truncated moment problem on reducible cubic curves I: Parabolic and Circular type relations</a>, Complex Anal. Oper. Theory. 18, 111 (2024) 54 pp. (<a href="https://zalara.github.io/Papers/truncated-moment-problem-on-reducible-cubic-curves-i-parabolic-and-circular-relations.pdf">pdf</a>)
+* <a href="https://www.tandfonline.com/doi/full/10.1080/03081087.2023.2212316">The truncated moment problem on curves y=q(x) and yx^ℓ=1</a>, Linear and Multilinear Algebra 72, 12 (2024) 1922-1966. (<a href="https://zalara.github.io/Papers/truncated-moment-problem-on-polynomial-and-reciprocal-power-curves.pdf">pdf</a>)
+* <a href="https://www.sciencedirect.com/science/article/pii/S0022247X22005777?via%3Dihub">The strong truncated Hamburger moment problem with and without gaps</a>, J. Math. Anal. Appl. 516 (2022) 21 pp. (<a href="https://zalara.github.io/Papers/strong-truncated-hamburger-moment-problem-with-and-without-gaps.pdf">pdf</a>)
+* <a href="https://www.sciencedirect.com/science/article/abs/pii/S0024379522001951">The truncated moment problem on the union of parallel lines</a>, Linear Algebra Appl. 649 (2022) 186-239. (<a href="https://zalara.github.io/Papers/truncated-moment-problem-on-the-union-of-parallel-lines.pdf">pdf</a>)
+* <a href="https://link.springer.com/article/10.1007/s00020-021-02628-6">The truncated Hamburger moment problems with gaps in the index set</a>, Integ. Equ. Oper. Theory 93 (2021) 36 pp. (<a href="https://zalara.github.io/Papers/truncated-hamburger-moment-problems-with-gaps-in-the-index-set.pdf">pdf</a>)
 
 ## Commutative Real Algebraic Geometry
 
-* with <a href="https://tu-dresden.de/mn/math/geometrie/kummer">M. Kummer</a>: <a href="https://zalara.github.io/Papers/NonnegCubicsNew.pdf">Non-negative polynomials on generalized elliptic curves.</a>
+* with <a href="https://tu-dresden.de/mn/math/geometrie/kummer">M. Kummer</a>: <a href="https://zalara.github.io/Papers/non-negative-polynomials-on-generalized-elliptic-curves.pdf">Non-negative polynomials on generalized elliptic curves.</a>
 * with <a href="https://igorklep.github.io/index.html">I. Klep</a>, <a href="https://www.fmf.uni-lj.si/en/directory/231/sivic-klemen/">K. Šivic</a>: <a href="https://www.sciencedirect.com/science/article/pii/S0021869325005526?via%3Dihub">
-	Cross-positive linear maps, sums of squares and positive polynomials</a>, Journal of Algebra  688 (2026) 189-243. (<a href="https://zalara.github.io/Papers/CrossPosVsCCPArxiv.pdf">pdf</a>)
+	Cross-positive linear maps, sums of squares and positive polynomials</a>, Journal of Algebra  688 (2026) 189-243. (<a href="https://zalara.github.io/Papers/cross-positive-linear-maps-sums-of-squares-and-positive-polynomials.pdf">pdf</a>)
 * with <a href="https://www.famnit.upr.si/sl/zaposleni-in-sodelavci/tea.strekelj/">T. Štrekelj</a>: <a href="https://www.sciencedirect.com/science/article/pii/S0024379525003465?via%3Dihub">Construction of exceptional copositive matrices</a>,
-	Linear Algebra Appl. 727 (2025) 368-384. (<a href="https://zalara.github.io/Papers/Exceptional_COP_matrices.pdf">pdf</a>)
+	Linear Algebra Appl. 727 (2025) 368-384. (<a href="https://zalara.github.io/Papers/construction-of-exceptional-copositive-matrices.pdf">pdf</a>)
 * with <a href="https://igorklep.github.io/index.html">I. Klep</a>, <a href="https://www.famnit.upr.si/sl/zaposleni-in-sodelavci/tea.strekelj/">T. Štrekelj</a>: <a href="https://epubs.siam.org/doi/epdf/10.1137/23M1583491">
-	A random copositive matrix is completely positive with positive probability</a>, SIAM Journal on Applied Algebra and Geometry 8, 3 (2024) 583-611. (<a href="https://zalara.github.io/Papers/COPvsCP.pdf">pdf</a>)
+	A random copositive matrix is completely positive with positive probability</a>, SIAM Journal on Applied Algebra and Geometry 8, 3 (2024) 583-611. (<a href="https://zalara.github.io/Papers/a-random-copositive-matrix-is-completely-positive-with-positive-probability.pdf">pdf</a>)
 * with <a href="https://igorklep.github.io/index.html">I. Klep</a>, <a href="https://people.clas.ufl.edu/sam/">S. McCullough</a>, <a href="https://www.fmf.uni-lj.si/en/directory/231/sivic-klemen/">K. Šivic</a>:
   	<a href="https://academic.oup.com/imrn/advance-article-abstract/doi/10.1093/imrn/rnx203/4210362">There are many more positive maps than completely positive maps</a>, 
-	Int. Math. Res. Not. 11 (2019) 3313-3375. (<a href="https://zalara.github.io/Papers/POSvsCP.pdf">pdf</a>)
+	Int. Math. Res. Not. 11 (2019) 3313-3375. (<a href="https://zalara.github.io/Papers/there-are-many-more-positive-maps-than-completely-positive-maps.pdf">pdf</a>)
 
 ## Noncommutative Moment Problems
 
-* with <a href="http://www.imfm.si/sodelavci/imfmmember.2025-05-05.3883886399/view?set_language=sl">I. Zobovič</a>: <a href="https://zalara.github.io/Papers/Matricial_Rational.pdf">The matricial univariate rational truncated moment problem.</a>
-* with <a href="http://www.imfm.si/sodelavci/imfmmember.2025-05-05.3883886399/view?set_language=sl">I. Zobovič</a>: <a href="https://www.tandfonline.com/doi/full/10.1080/03081087.2026.2772521">Matricial Gaussian quadrature rules: singular case</a>, Linear and Multilinear Algebra (2026). (<a href="https://zalara.github.io/Papers/MGQR-PSD.pdf">pdf</a>)
+* with <a href="http://www.imfm.si/sodelavci/imfmmember.2025-05-05.3883886399/view?set_language=sl">I. Zobovič</a>: <a href="https://zalara.github.io/Papers/matricial-univariate-rational-truncated-moment-problem.pdf">The matricial univariate rational truncated moment problem.</a>
+* with <a href="http://www.imfm.si/sodelavci/imfmmember.2025-05-05.3883886399/view?set_language=sl">I. Zobovič</a>: <a href="https://www.tandfonline.com/doi/full/10.1080/03081087.2026.2772521">Matricial Gaussian quadrature rules: singular case</a>, Linear and Multilinear Algebra (2026). (<a href="https://zalara.github.io/Papers/matricial-gaussian-quadrature-rules-singular-case.pdf">pdf</a>)
 * with <a href="http://www.imfm.si/sodelavci/imfmmember.2025-05-05.3883886399/view?set_language=sl">I. Zobovič</a>: <a href="https://www.sciencedirect.com/science/article/abs/pii/S0024379525004550">
-	Matricial Gaussian quadrature rules: nonsingular case</a>, Linear Algebra Appl. 731 (2026) 160-185. (<a href="https://zalara.github.io/Papers/MGQR-PD.pdf">pdf</a>)
+	Matricial Gaussian quadrature rules: nonsingular case</a>, Linear Algebra Appl. 731 (2026) 160-185. (<a href="https://zalara.github.io/Papers/matricial-gaussian-quadrature-rules-nonsingular-case.pdf">pdf</a>)
 * with <a href="https://www.researchgate.net/profile/Abhishek-Bhardwaj-25">A. Bhardwaj</a>: <a href="https://www.sciencedirect.com/science/article/pii/S0022247X21000159">The tracial moment problem on quadratic varieties</a>,
-	J. Math. Anal. Appl. 498 (2021) 39 pp. (<a href="https://zalara.github.io/Papers/MomTracial2.pdf">pdf</a>)
+	J. Math. Anal. Appl. 498 (2021) 39 pp. (<a href="https://zalara.github.io/Papers/tracial-moment-problem-on-quadratic-varieties.pdf">pdf</a>)
 * with <a href="https://www.researchgate.net/profile/Abhishek-Bhardwaj-25">A. Bhardwaj</a>: <a href="https://link.springer.com/article/10.1007%2Fs11785-017-0756-3">The singular bivariate quartic tracial moment problem</a>, 
-	Complex Anal. Oper. Theory 12 (2018) 1057-1142. (<a href="https://zalara.github.io/Papers/MomTracial1.pdf">pdf</a>)
+	Complex Anal. Oper. Theory 12 (2018) 1057-1142. (<a href="https://zalara.github.io/Papers/singular-bivariate-quartic-tracial-moment-problem.pdf">pdf</a>)
 * with <a href="https://www.fmf.uni-lj.si/en/directory/29/cimpric-jakob/">J. Cimprič</a>: <a href="https://www.sciencedirect.com/science/article/pii/S0022247X12010025">Moment problems for operator polynomials</a>,
- 	J. Math. Anal. Appl. 401 (2013) 307-316. (<a href="https://zalara.github.io/Papers/OperatorMom.pdf">pdf</a>)
+ 	J. Math. Anal. Appl. 401 (2013) 307-316. (<a href="https://zalara.github.io/Papers/moment-problems-for-operator-polynomials.pdf">pdf</a>)
   
 ## Noncommutative Real Algebraic Geometry
 
-* with <a href="https://jindalabhay.github.io/">A. Jindal</a>: <a href="https://zalara.github.io/Papers/OperatorFejerRiesz-Gaps-DegreeBounds.pdf">Operator Fejér–Riesz theorems with gaps and degree bounds</a>, preprint (2026). (<a href="https://zalara.github.io/Papers/OperatorFejerRiesz-Gaps-DegreeBounds.pdf">pdf</a>)
-* with <a href="https://www.lse.ac.uk/people/shengding-sun">S. Sun</a>: <a href="https://www.sciencedirect.com/science/article/pii/S0022404926000046?via%3Dihub">Matrix Fejér-Riesz type theorem for a union of an interval and a point</a>, J. Pure Appl. Algebra. 230 (2026) 108173. (<a href="https://zalara.github.io/Papers/MatrixFejerRiesz-Interval-Point.pdf">pdf</a>)
+* with <a href="https://jindalabhay.github.io/">A. Jindal</a>: <a href="https://zalara.github.io/Papers/operator-fejer-riesz-theorems-with-gaps-and-degree-bounds.pdf">Operator Fejér–Riesz theorems with gaps and degree bounds</a>, preprint (2026). (<a href="https://zalara.github.io/Papers/operator-fejer-riesz-theorems-with-gaps-and-degree-bounds.pdf">pdf</a>)
+* with <a href="https://www.lse.ac.uk/people/shengding-sun">S. Sun</a>: <a href="https://www.sciencedirect.com/science/article/pii/S0022404926000046?via%3Dihub">Matrix Fejér-Riesz type theorem for a union of an interval and a point</a>, J. Pure Appl. Algebra. 230 (2026) 108173. (<a href="https://zalara.github.io/Papers/matrix-fejer-riesz-type-theorem-for-a-union-of-an-interval-and-a-point.pdf">pdf</a>)
 * <a href="https://www.sciencedirect.com/science/article/pii/S0022247X16303675">Operator Positivstellensätze for noncommutative polynomials positive on matrix convex sets</a>, 
-	J. Math. Anal. Appl. 445 (2017) 32-80. (<a href="https://zalara.github.io/Papers/OperatorPsatze.pdf">pdf</a>)
+	J. Math. Anal. Appl. 445 (2017) 32-80. (<a href="https://zalara.github.io/Papers/operator-positivstellensaetze-for-noncommutative-polynomials-positive-on-matrix-convex-sets.pdf">pdf</a>)
 * <a href="https://www.sciencedirect.com/science/article/pii/S0022404915003345">Matrix Fejér-Riesz theorem with gaps</a>, 
-	J. Pure Appl. Algebra 220 (2016) 2533-2548. (<a href="https://zalara.github.io/Papers/MatrixFejerRiesz.pdf">pdf</a>,<a href="https://zalara.github.io/Papers/MatrixFejerRieszArxivOriginal.pdf">Arxiv-v1</a>)
+	J. Pure Appl. Algebra 220 (2016) 2533-2548. (<a href="https://zalara.github.io/Papers/matrix-fejer-riesz-theorem-with-gaps.pdf">pdf</a>,<a href="https://zalara.github.io/Papers/matrix-fejer-riesz-theorem-with-gaps-arxiv-v1.pdf">Arxiv-v1</a>)
 * <a href="https://www.tandfonline.com/doi/abs/10.1080/00927872.2011.590565?journalCode=lagb20">A note on a matrix version of the Farkas lemma</a>,
 	Comm. Algebra 40 (2012) 3420-3429.
 
 ## Operator Theory
 
-* with <a href="https://rnailwal.github.io/">R. Nailwal</a>: <a href="https://zalara.github.io/Papers/Cyclicity_in_Mix_weight.pdf">Cyclic polynomials in mixed-weighted Dirichlet-type spaces.</a>
-* with <a href="https://www.researchgate.net/profile/Matjaz-Omladic">M. Omladič</a>, <a href="https://uwaterloo.ca/pure-mathematics/profiles/heydar-radjavi">H. Radjavi</a>, <a href="https://www.fmf.uni-lj.si/en/directory/231/sivic-klemen/">K. Šivic</a>: <a href="https://www.sciencedirect.com/science/article/pii/S0024379526003800?via%3Dihub">Thick compressions of thin algebras</a>, Linear Algebra Appl. 753 (2027) 273-298. (<a href="https://zalara.github.io/Papers/ThickCompressions-ThinAlgebras.pdf">pdf</a>)
-* with <a href="https://rnailwal.github.io/">R. Nailwal</a>: <a href="https://link.springer.com/article/10.1007/s13324-026-01233-3">Cyclic polynomials in Dirichlet-type Spaces of the unit bidisk,</a> Anal. Math. Phys. 16, 87 (2026). (<a href="https://zalara.github.io/Papers/Cyclicity.pdf">pdf</a>)
+* with <a href="https://rnailwal.github.io/">R. Nailwal</a>: <a href="https://zalara.github.io/Papers/cyclic-polynomials-in-mixed-weighted-dirichlet-type-spaces.pdf">Cyclic polynomials in mixed-weighted Dirichlet-type spaces.</a>
+* with <a href="https://www.researchgate.net/profile/Matjaz-Omladic">M. Omladič</a>, <a href="https://uwaterloo.ca/pure-mathematics/profiles/heydar-radjavi">H. Radjavi</a>, <a href="https://www.fmf.uni-lj.si/en/directory/231/sivic-klemen/">K. Šivic</a>: <a href="https://www.sciencedirect.com/science/article/pii/S0024379526003800?via%3Dihub">Thick compressions of thin algebras</a>, Linear Algebra Appl. 753 (2027) 273-298. (<a href="https://zalara.github.io/Papers/thick-compressions-of-thin-algebras.pdf">pdf</a>)
+* with <a href="https://rnailwal.github.io/">R. Nailwal</a>: <a href="https://link.springer.com/article/10.1007/s13324-026-01233-3">Cyclic polynomials in Dirichlet-type Spaces of the unit bidisk,</a> Anal. Math. Phys. 16, 87 (2026). (<a href="https://zalara.github.io/Papers/cyclic-polynomials-in-dirichlet-type-spaces-of-the-unit-bidisk.pdf">pdf</a>)
 * with <a href="https://www.fmf.uni-lj.si/en/directory/29/cimpric-jakob/">J. Cimprič</a>: <a href="https://www.sciencedirect.com/science/article/pii/S0024379520301324?via%3Dihub"> A local-global principle for linear dependence in enveloping algebras of Lie
-  	algebras</a>, Linear Algebra Appl. 596 (2020) 230-255. (<a href="https://zalara.github.io/Papers/LocalGlobal.pdf">pdf</a>)
-* <a href="https://link.springer.com/article/10.1007/s00020-014-2148-7">Non-negative spectral measures and representations of C*-algebras</a>, Integ. Equ. Oper. Theory 79 (2014) 219-242. (<a href="https://zalara.github.io/Papers/SpectralCstarAlgebras.pdf">pdf</a>)
+  	algebras</a>, Linear Algebra Appl. 596 (2020) 230-255. (<a href="https://zalara.github.io/Papers/local-global-principle-for-linear-dependence-in-enveloping-algebras-of-lie-algebras.pdf">pdf</a>)
+* <a href="https://link.springer.com/article/10.1007/s00020-014-2148-7">Non-negative spectral measures and representations of C*-algebras</a>, Integ. Equ. Oper. Theory 79 (2014) 219-242. (<a href="https://zalara.github.io/Papers/non-negative-spectral-measures-and-representations-of-c-star-algebras.pdf">pdf</a>)
 
 ## Copula Theory
 
-* with <a href="https://www.researchgate.net/profile/Matjaz-Omladic">M. Omladič</a>, <a href="https://fri.uni-lj.si/en/about-faculty/employees/martin-vuk">M. Vuk</a>: <a href="https://zalara.github.io/Papers/2_point_interpolation.pdf">Two-point copula interpolation by coordinate projection</a>.
-* with <a href="https://www.researchgate.net/profile/Matjaz-Omladic">M. Omladič</a>, <a href="https://fri.uni-lj.si/en/about-faculty/employees/martin-vuk">M. Vuk</a>: <a href="https://zalara.github.io/Papers/linear_programming_approach_to_finite_copula_interpolation.pdf">A linear programming approach to finite copula interpolation</a>.
-* with <a href="https://www.researchgate.net/profile/Matjaz-Omladic">M. Omladič</a>, <a href="https://www.fdv.uni-lj.si/en/news-and-information/contacts/teachers/info/damjan-skulj">D. Škulj</a>: <a href="https://zalara.github.io/Papers/Undominatedness_2D.pdf">Pointwise order and undominated copulas with prescribed sections along arbitrary tracks</a>.
-* with <a href="https://www.researchgate.net/profile/Matjaz-Omladic">M. Omladič</a>, D. Živković: <a href="https://zalara.github.io/Papers/Imprecise_copulas.pdf">Imprecise copulas</a>.
+* with <a href="https://www.researchgate.net/profile/Matjaz-Omladic">M. Omladič</a>, <a href="https://fri.uni-lj.si/en/about-faculty/employees/martin-vuk">M. Vuk</a>: <a href="https://zalara.github.io/Papers/two-point-copula-interpolation-by-coordinate-projection.pdf">Two-point copula interpolation by coordinate projection</a>.
+* with <a href="https://www.researchgate.net/profile/Matjaz-Omladic">M. Omladič</a>, <a href="https://fri.uni-lj.si/en/about-faculty/employees/martin-vuk">M. Vuk</a>: <a href="https://zalara.github.io/Papers/linear-programming-approach-to-finite-copula-interpolation.pdf">A linear programming approach to finite copula interpolation</a>.
+* with <a href="https://www.researchgate.net/profile/Matjaz-Omladic">M. Omladič</a>, <a href="https://www.fdv.uni-lj.si/en/news-and-information/contacts/teachers/info/damjan-skulj">D. Škulj</a>: <a href="https://zalara.github.io/Papers/pointwise-order-and-undominated-copulas-with-prescribed-sections-along-arbitrary-tracks.pdf">Pointwise order and undominated copulas with prescribed sections along arbitrary tracks</a>.
+* with <a href="https://www.researchgate.net/profile/Matjaz-Omladic">M. Omladič</a>, D. Živković: <a href="https://zalara.github.io/Papers/imprecise-copulas.pdf">Imprecise copulas</a>.
 * with <a href="https://www.researchgate.net/profile/Matjaz-Omladic">M. Omladič</a>, <a href="https://fri.uni-lj.si/en/about-faculty/employees/martin-vuk">M. Vuk</a>: <a href="https://www.sciencedirect.com/science/article/pii/S0888613X26001234">Maximal signed volume for (multivariate) supermodular quasi-copulas</a>, International Journal of Approximate Reasoning 197 (2026) 109748. 
-  (<a href="https://zalara.github.io/Papers/k-increasing-quasi-copulas.pdf">pdf</a>)
+  (<a href="https://zalara.github.io/Papers/maximal-signed-volume-for-multivariate-supermodular-quasi-copulas.pdf">pdf</a>)
 * with <a href="https://www.researchgate.net/profile/Matjaz-Omladic">M. Omladič</a>, <a href="https://fri.uni-lj.si/en/about-faculty/employees/martin-vuk">M. Vuk</a>: 
-	<a href="https://www.sciencedirect.com/science/article/pii/S0165011425004361?via%3Dihub">Extreme mass distributions for quasi-copulas</a>, Fuzzy Sets and Systems 527 (2026) 109698. (<a href="https://zalara.github.io/Papers/Quasi_copulas_analytically.pdf">pdf</a>)
+	<a href="https://www.sciencedirect.com/science/article/pii/S0165011425004361?via%3Dihub">Extreme mass distributions for quasi-copulas</a>, Fuzzy Sets and Systems 527 (2026) 109698. (<a href="https://zalara.github.io/Papers/extreme-mass-distributions-for-quasi-copulas.pdf">pdf</a>)
 * with M. Belšak, <a href="https://www.researchgate.net/profile/Matjaz-Omladic">M. Omladič</a>, <a href="https://fri.uni-lj.si/en/about-faculty/employees/martin-vuk">M. Vuk</a>:
   	<a href="https://www.sciencedirect.com/science/article/pii/S0165011425001964?via%3Dihub">Extreme values of the mass distribution associated with d-quasi-copulas via linear programming</a>, Fuzzy Sets and Systems 517 (2025) 109457
-  	(<a href="https://zalara.github.io/Papers/QuasiCopulasViaLP.pdf">pdf</a>)
+  	(<a href="https://zalara.github.io/Papers/extreme-mass-values-for-d-quasi-copulas-via-linear-programming.pdf">pdf</a>)
 
 ## Toric Varieties
 
-* with <a href="https://matfilip.github.io/">M. Filip</a>: <a href="https://zalara.github.io/Papers/unobstructedness.pdf">Unobstructedness of affine terminal Gorenstein toric fourfolds.</a>
+* with <a href="https://matfilip.github.io/">M. Filip</a>: <a href="https://zalara.github.io/Papers/unobstructedness-of-affine-terminal-gorenstein-toric-fourfolds.pdf">Unobstructedness of affine terminal Gorenstein toric fourfolds.</a>
 
 ## Grants
 

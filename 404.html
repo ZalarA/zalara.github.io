@@ -1,0 +1,69 @@
+---
+layout: default
+title: Page not found | Aljaž Zalar
+permalink: /404.html
+---
+<script>
+  // Keep old paper bookmarks working, including fragments such as #page=5.
+  const movedPapers = {
+    "/Papers/2_point_interpolation.pdf": "/Papers/two-point-copula-interpolation-by-coordinate-projection.pdf",
+    "/Papers/COPvsCP.pdf": "/Papers/a-random-copositive-matrix-is-completely-positive-with-positive-probability.pdf",
+    "/Papers/CrossPosVsCCPArxiv.pdf": "/Papers/cross-positive-linear-maps-sums-of-squares-and-positive-polynomials.pdf",
+    "/Papers/Cyclic_polynomials_Dirichlet.pdf": "/Papers/cyclic-polynomials-in-dirichlet-type-spaces-of-the-unit-bidisk-2025-12.pdf",
+    "/Papers/Cyclicity.pdf": "/Papers/cyclic-polynomials-in-dirichlet-type-spaces-of-the-unit-bidisk.pdf",
+    "/Papers/Cyclicity_in_Mix_weight.pdf": "/Papers/cyclic-polynomials-in-mixed-weighted-dirichlet-type-spaces.pdf",
+    "/Papers/Exceptional_COP_matrices.pdf": "/Papers/construction-of-exceptional-copositive-matrices.pdf",
+    "/Papers/Extension_property.pdf": "/Papers/truncated-moment-problems-and-the-extension-property-on-monomial-curves.pdf",
+    "/Papers/GQR.pdf": "/Papers/moment-theory-approach-to-gaussian-quadratures-with-prescribed-nodes.pdf",
+    "/Papers/Imprecise_copulas.pdf": "/Papers/imprecise-copulas.pdf",
+    "/Papers/LocalGlobal.pdf": "/Papers/local-global-principle-for-linear-dependence-in-enveloping-algebras-of-lie-algebras.pdf",
+    "/Papers/MGQR-PD.pdf": "/Papers/matricial-gaussian-quadrature-rules-nonsingular-case.pdf",
+    "/Papers/MGQR-PSD.pdf": "/Papers/matricial-gaussian-quadrature-rules-singular-case.pdf",
+    "/Papers/Matricial_Rational.pdf": "/Papers/matricial-univariate-rational-truncated-moment-problem.pdf",
+    "/Papers/MatrixFejerRiesz-Interval-Point.pdf": "/Papers/matrix-fejer-riesz-type-theorem-for-a-union-of-an-interval-and-a-point.pdf",
+    "/Papers/MatrixFejerRiesz.pdf": "/Papers/matrix-fejer-riesz-theorem-with-gaps.pdf",
+    "/Papers/MatrixFejerRieszArxivOriginal.pdf": "/Papers/matrix-fejer-riesz-theorem-with-gaps-arxiv-v1.pdf",
+    "/Papers/MomTracial1.pdf": "/Papers/singular-bivariate-quartic-tracial-moment-problem.pdf",
+    "/Papers/MomTracial2.pdf": "/Papers/tracial-moment-problem-on-quadratic-varieties.pdf",
+    "/Papers/MomentsOnCubics.pdf": "/Papers/positive-polynomials-and-the-truncated-moment-problem-on-plane-cubics.pdf",
+    "/Papers/NonnegCubicsNew.pdf": "/Papers/non-negative-polynomials-on-generalized-elliptic-curves.pdf",
+    "/Papers/OperatorFejerRiesz-Gaps-DegreeBounds.pdf": "/Papers/operator-fejer-riesz-theorems-with-gaps-and-degree-bounds.pdf",
+    "/Papers/OperatorMom.pdf": "/Papers/moment-problems-for-operator-polynomials.pdf",
+    "/Papers/OperatorPsatze.pdf": "/Papers/operator-positivstellensaetze-for-noncommutative-polynomials-positive-on-matrix-convex-sets.pdf",
+    "/Papers/POSvsCP.pdf": "/Papers/there-are-many-more-positive-maps-than-completely-positive-maps.pdf",
+    "/Papers/QuasiCopulasViaLP.pdf": "/Papers/extreme-mass-values-for-d-quasi-copulas-via-linear-programming.pdf",
+    "/Papers/QuasiCopulasviaLP.pdf": "/Papers/extreme-mass-values-for-d-quasi-copulas-via-linear-programming.pdf",
+    "/Papers/Quasi_Copulas_via_LP.pdf": "/Papers/extreme-mass-values-for-d-quasi-copulas-via-linear-programming.pdf",
+    "/Papers/Quasi_copulas_analytically.pdf": "/Papers/extreme-mass-distributions-for-quasi-copulas.pdf",
+    "/Papers/RTMP-revision.pdf": "/Papers/truncated-univariate-rational-moment-problem.pdf",
+    "/Papers/RTMP.pdf": "/Papers/truncated-univariate-rational-moment-problem-2024-11.pdf",
+    "/Papers/RandCopCpPosProb.pdf": "/Papers/a-random-copositive-matrix-is-completely-positive-with-positive-probability-2024-02.pdf",
+    "/Papers/SMPS_26.pdf": "/Papers/maximal-signed-volume-for-k-increasing-quasi-copulas-smps-2026-slides.pdf",
+    "/Papers/SpectralCstarAlgebras.pdf": "/Papers/non-negative-spectral-measures-and-representations-of-c-star-algebras.pdf",
+    "/Papers/TMP1.pdf": "/Papers/truncated-hamburger-moment-problems-with-gaps-in-the-index-set.pdf",
+    "/Papers/TMP2.pdf": "/Papers/truncated-moment-problem-on-the-union-of-parallel-lines.pdf",
+    "/Papers/TMP3.pdf": "/Papers/strong-truncated-hamburger-moment-problem-with-and-without-gaps.pdf",
+    "/Papers/TMP4.pdf": "/Papers/truncated-moment-problem-on-polynomial-and-reciprocal-power-curves.pdf",
+    "/Papers/TMP5.pdf": "/Papers/truncated-moment-problem-on-reducible-cubic-curves-i-parabolic-and-circular-relations.pdf",
+    "/Papers/TMPRedCubicCurves1.pdf": "/Papers/truncated-moment-problem-on-reducible-cubic-curves-i-parabolic-and-circular-relations-2024-03.pdf",
+    "/Papers/TMP_cubic_reducible_2.pdf": "/Papers/truncated-moment-problem-on-reducible-cubic-curves-hyperbolic-relations.pdf",
+    "/Papers/TMP_elliptic.pdf": "/Papers/truncated-moment-problem-on-cubic-curves-in-weierstrass-form.pdf",
+    "/Papers/TMP_with_XY.pdf": "/Papers/bivariate-truncated-moment-sequences-with-column-relation-xy-equals-x-to-m-plus-q-of-x.pdf",
+    "/Papers/The_Core_variety_of_Lower_Degree_Moment_Sequences.pdf": "/Papers/core-varieties-of-moment-matrices-with-low-degree-column-relations.pdf",
+    "/Papers/ThickCompressions-ThinAlgebras.pdf": "/Papers/thick-compressions-of-thin-algebras.pdf",
+    "/Papers/Undominatedness_2D.pdf": "/Papers/pointwise-order-and-undominated-copulas-with-prescribed-sections-along-arbitrary-tracks.pdf",
+    "/Papers/k-increasing-quasi-copulas.pdf": "/Papers/maximal-signed-volume-for-multivariate-supermodular-quasi-copulas.pdf",
+    "/Papers/linear_programming_approach_to_finite_copula_interpolation.pdf": "/Papers/linear-programming-approach-to-finite-copula-interpolation.pdf",
+    "/Papers/matrixfarkasrev.pdf": "/Papers/a-note-on-a-matrix-version-of-the-farkas-lemma.pdf",
+    "/Papers/unobstructedness.pdf": "/Papers/unobstructedness-of-affine-terminal-gorenstein-toric-fourfolds.pdf",
+    "/Papers/yxd_pure_TMP.pdf": "/Papers/pure-y-equals-x-to-d-truncated-moment-problem-2025-08.pdf",
+    "/Papers/yxd_pure_TMP_part_1.pdf": "/Papers/pure-y-equals-x-to-d-truncated-moment-problem-part-1-core-variety-approach.pdf"
+  };
+  const paper = movedPapers[location.pathname];
+  if (paper) location.replace(paper + location.search + location.hash);
+</script>
+
+<h1>Page not found</h1>
+<p>If you followed an old link to a paper, you can find it in the
+  <a href="/#publications">publications list</a>.</p>
+<p><a href="/">Return to the homepage</a></p>
